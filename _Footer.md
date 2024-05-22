@@ -1,0 +1,1 @@
+Este es mi Custom Footer reutilizable.
